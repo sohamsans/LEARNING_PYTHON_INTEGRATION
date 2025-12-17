@@ -1,0 +1,11 @@
+ollama
+ultralytics
+AppOpener
+Pillow
+edge-tts
+pygame
+speech_recognition
+faster_whisper
+torch
+opencv-python
+gdown

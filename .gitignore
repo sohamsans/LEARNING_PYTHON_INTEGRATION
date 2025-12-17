@@ -1,0 +1,31 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+workspace/
+temp_audio.wav
+response.mp3
+vision_input.png
+*.log
+
+# Models (if any large ones are left)
+*.pt
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
